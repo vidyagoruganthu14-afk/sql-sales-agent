@@ -1,0 +1,5 @@
+langgraph #This is the main framework to build our agent as a graph with nodes and edges
+langchain-groq #This connects LangGraph to Groq's LLM API so we can use Llama 3.3 70B
+langchain-core #This is the base package — gives us HumanMessage, SystemMessage, tool decorator
+psycopg2-binary #This is the connector between Python and PostgreSQL — without this Python cannot talk to Postgres at all
+python-dotenv #This reads your .env file and loads the API keys into your code safely
